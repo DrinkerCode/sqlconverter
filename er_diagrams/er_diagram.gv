@@ -1,0 +1,70 @@
+digraph "ER-Diagram" {
+	graph [fontname=SimHei fontsize=12 rankdir=LR splines=ortho]
+	node [fontname=SimSun shape=none]
+	caigouxinxi [label=<
+            <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
+            <TR><TD COLSPAN="2" BGCOLOR="#EFEFFF" PORT="head">采购信息</TD></TR>
+            <TR><TD ALIGN="LEFT" PORT="caigouriqi">采购日期</TD><TD>DATE</TD></TR>
+            </TABLE>
+        >]
+	config [label=<
+            <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
+            <TR><TD COLSPAN="2" BGCOLOR="#EFEFFF" PORT="head">配置文件</TD></TR>
+            
+            </TABLE>
+        >]
+	token [label=<
+            <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
+            <TR><TD COLSPAN="2" BGCOLOR="#EFEFFF" PORT="head">token表</TD></TR>
+            
+            </TABLE>
+        >]
+	users [label=<
+            <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
+            <TR><TD COLSPAN="2" BGCOLOR="#EFEFFF" PORT="head">用户表</TD></TR>
+            
+            </TABLE>
+        >]
+	yonghu [label=<
+            <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
+            <TR><TD COLSPAN="2" BGCOLOR="#EFEFFF" PORT="head">用户</TD></TR>
+            
+            </TABLE>
+        >]
+	zichanfenlei [label=<
+            <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
+            <TR><TD COLSPAN="2" BGCOLOR="#EFEFFF" PORT="head">资产分类</TD></TR>
+            
+            </TABLE>
+        >]
+	zichanguihai [label=<
+            <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
+            <TR><TD COLSPAN="2" BGCOLOR="#EFEFFF" PORT="head">资产归还</TD></TR>
+            
+            </TABLE>
+        >]
+	zichanjiechu [label=<
+            <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
+            <TR><TD COLSPAN="2" BGCOLOR="#EFEFFF" PORT="head">资产借出</TD></TR>
+            
+            </TABLE>
+        >]
+	zichanpandian [label=<
+            <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
+            <TR><TD COLSPAN="2" BGCOLOR="#EFEFFF" PORT="head">资产盘点</TD></TR>
+            
+            </TABLE>
+        >]
+	zichanweixiu [label=<
+            <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
+            <TR><TD COLSPAN="2" BGCOLOR="#EFEFFF" PORT="head">资产维修</TD></TR>
+            
+            </TABLE>
+        >]
+	zichanxinxi [label=<
+            <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="4">
+            <TR><TD COLSPAN="2" BGCOLOR="#EFEFFF" PORT="head">资产信息</TD></TR>
+            
+            </TABLE>
+        >]
+}

@@ -1,0 +1,4 @@
+digraph ERD {
+	graph [fontname="Microsoft YaHei" nodesep=0.4 rankdir=TB ranksep=0.8]
+	node [fontname=SimSun shape=plaintext]
+}
